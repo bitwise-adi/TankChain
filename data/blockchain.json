@@ -1,0 +1,2154 @@
+{
+  "chain": [
+    {
+      "index": 0,
+      "month": "Genesis",
+      "timestamp": 1780094142.421699,
+      "transactions": [],
+      "previous_hash": "0",
+      "hash": "5a11ea695f09b20e8a21c813401431abbf675e30e346dc6b8f652679c968f2dd"
+    },
+    {
+      "index": 1,
+      "month": "2025-01",
+      "timestamp": 1780094142.4238343,
+      "transactions": [
+        {
+          "date": "2025-01-01",
+          "water_level": 10.0,
+          "status": "LOW",
+          "reason": "Motor failure (tampered) (tampered) (tampered) (tampered) (tampered) (tampered) (tampered) (tampered) (tampered) (tampered) (tampered) (tampered)"
+        },
+        {
+          "date": "2025-01-02",
+          "water_level": 13.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-01-03",
+          "water_level": 16.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-01-04",
+          "water_level": 19.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-01-05",
+          "water_level": 22.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-01-06",
+          "water_level": 25.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-01-07",
+          "water_level": 28.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-01-08",
+          "water_level": 31.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-01-09",
+          "water_level": 34.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-01-10",
+          "water_level": 37.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-01-11",
+          "water_level": 40.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-01-12",
+          "water_level": 43.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-01-13",
+          "water_level": 46.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-01-14",
+          "water_level": 49.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-01-15",
+          "water_level": 52.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-01-16",
+          "water_level": 55.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-01-17",
+          "water_level": 58.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-01-18",
+          "water_level": 61.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-01-19",
+          "water_level": 64.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-01-20",
+          "water_level": 67.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-01-21",
+          "water_level": 70.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-01-22",
+          "water_level": 73.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-01-23",
+          "water_level": 76.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-01-24",
+          "water_level": 79.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-01-25",
+          "water_level": 82.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-01-26",
+          "water_level": 85.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-01-27",
+          "water_level": 88.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-01-28",
+          "water_level": 91.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-01-29",
+          "water_level": 66.0,
+          "status": "NORMAL",
+          "reason": "Normsl Usage"
+        }
+      ],
+      "previous_hash": "5a11ea695f09b20e8a21c813401431abbf675e30e346dc6b8f652679c968f2dd",
+      "hash": "2ca6650ec51e23c5363fc7375c00fe50920f68f418a7e9c0f89b1120746dcc1e"
+    },
+    {
+      "index": 2,
+      "month": "2025-02",
+      "timestamp": 1780094142.4238343,
+      "transactions": [
+        {
+          "date": "2025-02-01",
+          "water_level": 17.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-02-02",
+          "water_level": 20.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-02-03",
+          "water_level": 23.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-02-04",
+          "water_level": 26.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-02-05",
+          "water_level": 29.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-02-06",
+          "water_level": 32.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-02-07",
+          "water_level": 35.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-02-08",
+          "water_level": 38.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-02-09",
+          "water_level": 41.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-02-10",
+          "water_level": 44.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-02-11",
+          "water_level": 47.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-02-12",
+          "water_level": 50.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-02-13",
+          "water_level": 53.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-02-14",
+          "water_level": 56.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-02-15",
+          "water_level": 59.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-02-16",
+          "water_level": 62.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-02-17",
+          "water_level": 65.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-02-18",
+          "water_level": 68.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-02-19",
+          "water_level": 71.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-02-20",
+          "water_level": 74.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-02-21",
+          "water_level": 77.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-02-22",
+          "water_level": 80.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-02-23",
+          "water_level": 83.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-02-24",
+          "water_level": 86.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-02-25",
+          "water_level": 89.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-02-26",
+          "water_level": 92.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-02-27",
+          "water_level": 95.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-02-28",
+          "water_level": 98.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        }
+      ],
+      "previous_hash": "2ca6650ec51e23c5363fc7375c00fe50920f68f418a7e9c0f89b1120746dcc1e",
+      "hash": "a97ff374ba52f8b1356744aab79e86333f1f22c58b3de8048f9be8d753efb6ba"
+    },
+    {
+      "index": 3,
+      "month": "2025-03",
+      "timestamp": 1780094142.4238343,
+      "transactions": [
+        {
+          "date": "2025-03-01",
+          "water_level": 24.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-03-02",
+          "water_level": 27.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-03-03",
+          "water_level": 30.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-03-04",
+          "water_level": 33.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-03-05",
+          "water_level": 36.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-03-06",
+          "water_level": 39.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-03-07",
+          "water_level": 42.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-03-08",
+          "water_level": 45.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-03-09",
+          "water_level": 48.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-03-10",
+          "water_level": 51.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-03-11",
+          "water_level": 54.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-03-12",
+          "water_level": 57.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-03-13",
+          "water_level": 60.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-03-14",
+          "water_level": 63.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-03-15",
+          "water_level": 66.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-03-16",
+          "water_level": 69.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-03-17",
+          "water_level": 72.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-03-18",
+          "water_level": 75.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-03-19",
+          "water_level": 78.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-03-20",
+          "water_level": 81.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-03-21",
+          "water_level": 84.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-03-22",
+          "water_level": 87.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-03-23",
+          "water_level": 90.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-03-24",
+          "water_level": 93.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-03-25",
+          "water_level": 96.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-03-26",
+          "water_level": 99.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-03-27",
+          "water_level": 1.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-03-28",
+          "water_level": 4.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        }
+      ],
+      "previous_hash": "a97ff374ba52f8b1356744aab79e86333f1f22c58b3de8048f9be8d753efb6ba",
+      "hash": "ace294307bb5bd56e641bf4de579fe50ca3821d463f7362d4aafe3a1ac33b715"
+    },
+    {
+      "index": 4,
+      "month": "2025-04",
+      "timestamp": 1780094142.4238343,
+      "transactions": [
+        {
+          "date": "2025-04-01",
+          "water_level": 31.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-04-02",
+          "water_level": 34.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-04-03",
+          "water_level": 37.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-04-04",
+          "water_level": 40.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-04-05",
+          "water_level": 43.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-04-06",
+          "water_level": 46.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-04-07",
+          "water_level": 49.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-04-08",
+          "water_level": 52.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-04-09",
+          "water_level": 55.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-04-10",
+          "water_level": 58.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-04-11",
+          "water_level": 61.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-04-12",
+          "water_level": 64.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-04-13",
+          "water_level": 67.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-04-14",
+          "water_level": 70.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-04-15",
+          "water_level": 73.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-04-16",
+          "water_level": 76.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-04-17",
+          "water_level": 79.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-04-18",
+          "water_level": 82.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-04-19",
+          "water_level": 85.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-04-20",
+          "water_level": 88.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-04-21",
+          "water_level": 91.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-04-22",
+          "water_level": 94.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-04-23",
+          "water_level": 97.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-04-24",
+          "water_level": 100.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-04-25",
+          "water_level": 2.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-04-26",
+          "water_level": 5.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-04-27",
+          "water_level": 8.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-04-28",
+          "water_level": 11.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        }
+      ],
+      "previous_hash": "ace294307bb5bd56e641bf4de579fe50ca3821d463f7362d4aafe3a1ac33b715",
+      "hash": "a00e07007efa17b29f815d40dbcd5f89d3ed94c4af66318df09d692aebfbc4bc"
+    },
+    {
+      "index": 5,
+      "month": "2025-05",
+      "timestamp": 1780094142.4238343,
+      "transactions": [
+        {
+          "date": "2025-05-01",
+          "water_level": 38.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-05-02",
+          "water_level": 41.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-05-03",
+          "water_level": 44.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-05-04",
+          "water_level": 47.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-05-05",
+          "water_level": 50.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-05-06",
+          "water_level": 53.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-05-07",
+          "water_level": 56.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-05-08",
+          "water_level": 59.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-05-09",
+          "water_level": 62.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-05-10",
+          "water_level": 65.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-05-11",
+          "water_level": 68.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-05-12",
+          "water_level": 71.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-05-13",
+          "water_level": 74.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-05-14",
+          "water_level": 77.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-05-15",
+          "water_level": 80.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-05-16",
+          "water_level": 83.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-05-17",
+          "water_level": 86.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-05-18",
+          "water_level": 89.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-05-19",
+          "water_level": 92.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-05-20",
+          "water_level": 95.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-05-21",
+          "water_level": 98.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-05-22",
+          "water_level": 0.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-05-23",
+          "water_level": 3.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-05-24",
+          "water_level": 6.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-05-25",
+          "water_level": 9.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-05-26",
+          "water_level": 12.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-05-27",
+          "water_level": 15.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-05-28",
+          "water_level": 18.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        }
+      ],
+      "previous_hash": "a00e07007efa17b29f815d40dbcd5f89d3ed94c4af66318df09d692aebfbc4bc",
+      "hash": "60c278fd032df9ca270bf3495d010e63bc22c82496a54337dfaa56b54ef13f5e"
+    },
+    {
+      "index": 6,
+      "month": "2025-06",
+      "timestamp": 1780094142.4238343,
+      "transactions": [
+        {
+          "date": "2025-06-01",
+          "water_level": 45.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-06-02",
+          "water_level": 48.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-06-03",
+          "water_level": 51.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-06-04",
+          "water_level": 54.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-06-05",
+          "water_level": 57.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-06-06",
+          "water_level": 60.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-06-07",
+          "water_level": 63.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-06-08",
+          "water_level": 66.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-06-09",
+          "water_level": 69.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-06-10",
+          "water_level": 72.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-06-11",
+          "water_level": 75.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-06-12",
+          "water_level": 78.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-06-13",
+          "water_level": 81.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-06-14",
+          "water_level": 84.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-06-15",
+          "water_level": 87.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-06-16",
+          "water_level": 90.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-06-17",
+          "water_level": 93.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-06-18",
+          "water_level": 96.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-06-19",
+          "water_level": 99.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-06-20",
+          "water_level": 1.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-06-21",
+          "water_level": 4.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-06-22",
+          "water_level": 7.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-06-23",
+          "water_level": 10.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-06-24",
+          "water_level": 13.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-06-25",
+          "water_level": 16.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-06-26",
+          "water_level": 19.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-06-27",
+          "water_level": 22.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-06-28",
+          "water_level": 25.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        }
+      ],
+      "previous_hash": "60c278fd032df9ca270bf3495d010e63bc22c82496a54337dfaa56b54ef13f5e",
+      "hash": "581791f654500b5d5bd9ebc62e6c4aaa40c7ae86aa191b658772257e9a3a0bcc"
+    },
+    {
+      "index": 7,
+      "month": "2025-07",
+      "timestamp": 1780094142.4238343,
+      "transactions": [
+        {
+          "date": "2025-07-01",
+          "water_level": 52.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-07-02",
+          "water_level": 55.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-07-03",
+          "water_level": 58.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-07-04",
+          "water_level": 61.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-07-05",
+          "water_level": 64.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-07-06",
+          "water_level": 67.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-07-07",
+          "water_level": 70.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-07-08",
+          "water_level": 73.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-07-09",
+          "water_level": 76.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-07-10",
+          "water_level": 79.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-07-11",
+          "water_level": 82.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-07-12",
+          "water_level": 85.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-07-13",
+          "water_level": 88.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-07-14",
+          "water_level": 91.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-07-15",
+          "water_level": 94.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-07-16",
+          "water_level": 97.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-07-17",
+          "water_level": 100.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-07-18",
+          "water_level": 2.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-07-19",
+          "water_level": 5.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-07-20",
+          "water_level": 8.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-07-21",
+          "water_level": 11.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-07-22",
+          "water_level": 14.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-07-23",
+          "water_level": 17.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-07-24",
+          "water_level": 20.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-07-25",
+          "water_level": 23.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-07-26",
+          "water_level": 26.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-07-27",
+          "water_level": 29.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-07-28",
+          "water_level": 32.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        }
+      ],
+      "previous_hash": "581791f654500b5d5bd9ebc62e6c4aaa40c7ae86aa191b658772257e9a3a0bcc",
+      "hash": "5a6b0707a7a93021d61779ec2681dcd7580442802f7a682dc62f10d0b6c8070b"
+    },
+    {
+      "index": 8,
+      "month": "2025-08",
+      "timestamp": 1780094142.4238343,
+      "transactions": [
+        {
+          "date": "2025-08-01",
+          "water_level": 59.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-08-02",
+          "water_level": 62.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-08-03",
+          "water_level": 65.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-08-04",
+          "water_level": 68.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-08-05",
+          "water_level": 71.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-08-06",
+          "water_level": 74.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-08-07",
+          "water_level": 77.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-08-08",
+          "water_level": 80.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-08-09",
+          "water_level": 83.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-08-10",
+          "water_level": 86.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-08-11",
+          "water_level": 89.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-08-12",
+          "water_level": 92.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-08-13",
+          "water_level": 95.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-08-14",
+          "water_level": 98.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-08-15",
+          "water_level": 0.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-08-16",
+          "water_level": 3.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-08-17",
+          "water_level": 6.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-08-18",
+          "water_level": 9.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-08-19",
+          "water_level": 12.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-08-20",
+          "water_level": 15.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-08-21",
+          "water_level": 18.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-08-22",
+          "water_level": 21.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-08-23",
+          "water_level": 24.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-08-24",
+          "water_level": 27.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-08-25",
+          "water_level": 30.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-08-26",
+          "water_level": 33.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-08-27",
+          "water_level": 36.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-08-28",
+          "water_level": 39.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        }
+      ],
+      "previous_hash": "5a6b0707a7a93021d61779ec2681dcd7580442802f7a682dc62f10d0b6c8070b",
+      "hash": "a28187c7a0b65b3820cfa4c7da55d74fc25cfa17e7b9ea6e2cc9749f58c26b0c"
+    },
+    {
+      "index": 9,
+      "month": "2025-09",
+      "timestamp": 1780094142.425863,
+      "transactions": [
+        {
+          "date": "2025-09-01",
+          "water_level": 66.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-09-02",
+          "water_level": 69.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-09-03",
+          "water_level": 72.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-09-04",
+          "water_level": 75.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-09-05",
+          "water_level": 78.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-09-06",
+          "water_level": 81.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-09-07",
+          "water_level": 84.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-09-08",
+          "water_level": 87.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-09-09",
+          "water_level": 90.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-09-10",
+          "water_level": 93.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-09-11",
+          "water_level": 96.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-09-12",
+          "water_level": 99.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-09-13",
+          "water_level": 1.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-09-14",
+          "water_level": 4.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-09-15",
+          "water_level": 7.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-09-16",
+          "water_level": 10.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-09-17",
+          "water_level": 13.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-09-18",
+          "water_level": 16.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-09-19",
+          "water_level": 19.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-09-20",
+          "water_level": 22.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-09-21",
+          "water_level": 25.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-09-22",
+          "water_level": 28.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-09-23",
+          "water_level": 31.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-09-24",
+          "water_level": 34.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-09-25",
+          "water_level": 37.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-09-26",
+          "water_level": 40.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-09-27",
+          "water_level": 43.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-09-28",
+          "water_level": 46.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        }
+      ],
+      "previous_hash": "a28187c7a0b65b3820cfa4c7da55d74fc25cfa17e7b9ea6e2cc9749f58c26b0c",
+      "hash": "ac5578f9d2294cb51d8c4dba10ede4e885b8b858c2d47de135f5762487f3d16d"
+    },
+    {
+      "index": 10,
+      "month": "2025-10",
+      "timestamp": 1780094142.425863,
+      "transactions": [
+        {
+          "date": "2025-10-01",
+          "water_level": 73.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-10-02",
+          "water_level": 76.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-10-03",
+          "water_level": 79.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-10-04",
+          "water_level": 82.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-10-05",
+          "water_level": 85.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-10-06",
+          "water_level": 88.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-10-07",
+          "water_level": 91.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-10-08",
+          "water_level": 94.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-10-09",
+          "water_level": 97.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-10-10",
+          "water_level": 100.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-10-11",
+          "water_level": 2.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-10-12",
+          "water_level": 5.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-10-13",
+          "water_level": 8.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-10-14",
+          "water_level": 11.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-10-15",
+          "water_level": 14.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-10-16",
+          "water_level": 17.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-10-17",
+          "water_level": 20.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-10-18",
+          "water_level": 23.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-10-19",
+          "water_level": 26.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-10-20",
+          "water_level": 29.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-10-21",
+          "water_level": 32.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-10-22",
+          "water_level": 35.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-10-23",
+          "water_level": 38.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-10-24",
+          "water_level": 41.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-10-25",
+          "water_level": 44.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-10-26",
+          "water_level": 47.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-10-27",
+          "water_level": 50.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-10-28",
+          "water_level": 53.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        }
+      ],
+      "previous_hash": "ac5578f9d2294cb51d8c4dba10ede4e885b8b858c2d47de135f5762487f3d16d",
+      "hash": "c38ac3befe3f0adf3658940d3802d230d0697f8ae2da05911a4661abadfefba0"
+    },
+    {
+      "index": 11,
+      "month": "2025-11",
+      "timestamp": 1780094142.425863,
+      "transactions": [
+        {
+          "date": "2025-11-01",
+          "water_level": 80.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-11-02",
+          "water_level": 83.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-11-03",
+          "water_level": 86.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-11-04",
+          "water_level": 89.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-11-05",
+          "water_level": 92.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-11-06",
+          "water_level": 95.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-11-07",
+          "water_level": 98.0,
+          "status": "HIGH",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-11-08",
+          "water_level": 0.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-11-09",
+          "water_level": 3.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-11-10",
+          "water_level": 6.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-11-11",
+          "water_level": 9.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-11-12",
+          "water_level": 12.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-11-13",
+          "water_level": 15.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-11-14",
+          "water_level": 18.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-11-15",
+          "water_level": 21.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-11-16",
+          "water_level": 24.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-11-17",
+          "water_level": 27.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-11-18",
+          "water_level": 30.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-11-19",
+          "water_level": 33.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-11-20",
+          "water_level": 36.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-11-21",
+          "water_level": 39.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-11-22",
+          "water_level": 42.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-11-23",
+          "water_level": 45.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-11-24",
+          "water_level": 48.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-11-25",
+          "water_level": 51.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-11-26",
+          "water_level": 54.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-11-27",
+          "water_level": 57.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-11-28",
+          "water_level": 60.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        }
+      ],
+      "previous_hash": "c38ac3befe3f0adf3658940d3802d230d0697f8ae2da05911a4661abadfefba0",
+      "hash": "7e56b096039bb8f78eaf3f41d0e40dc2150a8470156c37afeb444f5662cb69a9"
+    },
+    {
+      "index": 12,
+      "month": "2025-12",
+      "timestamp": 1780094142.425863,
+      "transactions": [
+        {
+          "date": "2025-12-01",
+          "water_level": 87.0,
+          "status": "HIGH",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-12-02",
+          "water_level": 90.0,
+          "status": "HIGH",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-12-03",
+          "water_level": 93.0,
+          "status": "HIGH",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-12-04",
+          "water_level": 96.0,
+          "status": "HIGH",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-12-05",
+          "water_level": 99.0,
+          "status": "HIGH",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-12-06",
+          "water_level": 1.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-12-07",
+          "water_level": 4.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-12-08",
+          "water_level": 7.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-12-09",
+          "water_level": 10.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-12-10",
+          "water_level": 13.0,
+          "status": "LOW",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-12-11",
+          "water_level": 16.0,
+          "status": "LOW",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-12-12",
+          "water_level": 19.0,
+          "status": "LOW",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-12-13",
+          "water_level": 22.0,
+          "status": "LOW",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-12-14",
+          "water_level": 25.0,
+          "status": "LOW",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-12-15",
+          "water_level": 28.0,
+          "status": "LOW",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-12-16",
+          "water_level": 31.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-12-17",
+          "water_level": 34.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-12-18",
+          "water_level": 37.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-12-19",
+          "water_level": 40.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-12-20",
+          "water_level": 43.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-12-21",
+          "water_level": 46.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-12-22",
+          "water_level": 49.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-12-23",
+          "water_level": 52.0,
+          "status": "NORMAL",
+          "reason": "Tank overflow"
+        },
+        {
+          "date": "2025-12-24",
+          "water_level": 55.0,
+          "status": "NORMAL",
+          "reason": "Low rainfall"
+        },
+        {
+          "date": "2025-12-25",
+          "water_level": 58.0,
+          "status": "NORMAL",
+          "reason": "Heavy rainfall"
+        },
+        {
+          "date": "2025-12-26",
+          "water_level": 61.0,
+          "status": "NORMAL",
+          "reason": "Motor failure"
+        },
+        {
+          "date": "2025-12-27",
+          "water_level": 64.0,
+          "status": "NORMAL",
+          "reason": "Excess consumption"
+        },
+        {
+          "date": "2025-12-28",
+          "water_level": 67.0,
+          "status": "NORMAL",
+          "reason": "Water supply interruption"
+        },
+        {
+          "date": "2025-12-29",
+          "water_level": 67.0,
+          "status": "NORMAL",
+          "reason": "Powercut"
+        },
+        {
+          "date": "2025-12-30",
+          "water_level": 65.0,
+          "status": "NORMAL",
+          "reason": "ABCD"
+        }
+      ],
+      "previous_hash": "7e56b096039bb8f78eaf3f41d0e40dc2150a8470156c37afeb444f5662cb69a9",
+      "hash": "4ea944c90794a8c992182c9f2bb286d9a9a3744170c49a47d56ec3d4e8425c30"
+    }
+  ]
+}
